@@ -8,7 +8,7 @@
 [![PyPI](https://img.shields.io/pypi/v/teo-pytest-config-shared?color=blue)](https://pypi.org/project/teo-pytest-config-shared)
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://python.org)
 
-Part of the [@teo-garcia/templates](https://github.com/teo-garcia/templates) ecosystem
+Part of the [@teo-garcia/stack](https://github.com/teo-garcia/stack) ecosystem
 
 </div>
 
